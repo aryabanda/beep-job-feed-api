@@ -44,7 +44,6 @@ Start the application:
 python app.py
 ```
 
-The API is available at http://127.0.0.1:5000.
 
 ## API Endpoints
 
@@ -91,6 +90,15 @@ The application uses the existing JSON dataset instead of introducing a database
 - Uses a static fictional job dataset.
 - No authentication, pagination or database integration.
 - Hidden evaluation tests have not been verified.
+
+## Live Deployment
+
+- **Live API:** https://beep-job-feed-api-ptsl.onrender.com/
+- **Example Search:** https://beep-job-feed-api-ptsl.onrender.com/jobs?city=Pune&q=analyst
+- **Hosting:** Render
+- **Production Server:** Gunicorn
+
+The service may take some time to respond after inactivity if hosted on Render's free tier.
 
 ## AI Assistance
 

@@ -7,4 +7,4 @@
 - Built a Flask REST API with query parameter validation.
 - Kept the original tests unchanged and added 22 search and API tests.
 - Avoided unnecessary database integration and separate filtering logic.
-- All 25 local tests passed.
+- All 25 local tests passed, the API was deployed on Render, and the live search endpoint was verified.
